@@ -21,4 +21,4 @@ This folder contains Power BI dashboards for various analytics and reporting pur
 
 - Ensure you have proper access rights to the respective databases before opening dashboards
 - Data refresh schedules may vary by dashboard
-- Contact your database administrator for connection issues
+- Contact a database administrator for connection issues
